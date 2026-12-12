@@ -15,7 +15,7 @@ dependencies {
     api "io.github.leafcraftdev:yaml-api:1.0.1"
     api "io.github.leafcraftdev:commands-api:1.0.1"
     api "io.github.leafcraftdev:predict-api:1.0.0"
-    api "io.github.leafcraftdev:anvil-api:1.0.4"
+    api "io.github.leafcraftdev:anvil-api:1.0.5"
 
     testImplementation 'com.google.code.gson:gson:2.11.0'
 }

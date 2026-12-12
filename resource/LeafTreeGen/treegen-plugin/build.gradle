@@ -37,7 +37,7 @@ dependencies {
     api project(':resource:LeafTreeGen:treegen-paper')
     implementation(project(':bukkit:bukkit-common')) { transitive = false }
     implementation("io.github.leafcraftdev:effects-api:1.0.0") { transitive = false }
-    implementation("io.github.leafcraftdev:anvil-api:1.0.4") { transitive = false }
+    implementation("io.github.leafcraftdev:anvil-api:1.0.5") { transitive = false }
 
     if (findProject(':resource:LeafTreeGen:treegen-fabric') != null) {
         api(project(':resource:LeafTreeGen:treegen-fabric')) { transitive = false }
