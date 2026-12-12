@@ -8,8 +8,8 @@ plugins {
     id 'com.gradleup.shadow'
 }
 
-group = 'io.github.dailystruggle'
-version = '1.1.0'
+group = 'io.github.leafcraftdev'
+version = '1.0.0'
 
 base {
     archivesName = 'LeafTreeGen'
@@ -36,12 +36,13 @@ dependencies {
     // entry points as reachability roots while tree-shaking shaded SDK libraries.
     api project(':resource:LeafTreeGen:treegen-paper')
     implementation(project(':bukkit:bukkit-common')) { transitive = false }
-    implementation(project(':effects-api')) { transitive = false }
+    implementation("io.github.leafcraftdev:effects-api:1.0.0") { transitive = false }
+    implementation("io.github.leafcraftdev:anvil-api:1.0.5") { transitive = false }
 
     if (findProject(':resource:LeafTreeGen:treegen-fabric') != null) {
         api(project(':resource:LeafTreeGen:treegen-fabric')) { transitive = false }
         implementation(project(':fabric:fabric-common-unobf')) { transitive = false }
-        implementation(project(':effects-api:effects-api-fabric-unobf')) { transitive = false }
+        implementation("io.github.leafcraftdev:effects-api-fabric-unobf:1.0.0") { transitive = false }
     }
     if (findProject(':resource:LeafTreeGen:treegen-neoforge') != null) {
         api(project(':resource:LeafTreeGen:treegen-neoforge')) { transitive = false }
